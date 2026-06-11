@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>传统武术内容小红书年轻用户传播效果分析报告</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // 主色：黛蓝 - 沉稳大气，契合学术报告质感
+                        primary: '#1A2B49',
+                        // 辅助色：暖金 - 提亮点缀，呼应传统武术质感
+                        accent: '#C8A971',
+                        // 强调色：朱砂红 - 重点突出
+                        highlight: '#B83A2F',
+                        // 背景色：暖米灰 - 柔和不刺眼
+                        surface: '#F7F5F0',
+                    },
+                    boxShadow: {
+                        'card': '0 4px 20px -2px rgba(26, 43, 73, 0.06), 0 2px 8px -2px rgba(26, 43, 73, 0.04)',
+                        'card-hover': '0 12px 32px -4px rgba(26, 43, 73, 0.12), 0 4px 12px -4px rgba(26, 43, 73, 0.08)',
+                    },
+                    animation: {
+                        'fade-up': 'fadeUp 0.8s ease-out both',
+                    },
+                    keyframes: {
+                        fadeUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-balance {
+                text-wrap: balance;
+            }
+            .deco-line {
+                @apply h-px w-16 bg-gradient-to-r from-transparent via-accent to-transparent;
+            }
+        }
+    </style>
+</head>
+<body class="bg-surface text-gray-800 font-sans antialiased">
+    <!-- 顶部导航栏 - 毛玻璃质感 -->
+    <nav class="bg-white/75 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-gray-100/80">
+        <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between">
+            <h1 class="text-lg md:text-xl font-bold text-primary tracking-wide">数据调查大作业成果展示</h1>
+            <div class="hidden md:flex items-center gap-6 text-sm text-gray-600">
+                <a href="#dashboard" class="hover:text-primary transition-colors">可视化仪表板</a>
+                <a href="#files" class="hover:text-primary transition-colors">资料下载</a>
+                <a href="#team" class="hover:text-primary transition-colors">小组信息</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区：氛围感标题区 -->
+    <section class="relative py-20 md:py-28 overflow-hidden">
+        <!-- 背景光晕装饰 -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-primary/5 rounded-full blur-3xl -translate-y-1/3"></div>
+        <div class="absolute bottom-0 right-10 w-64 h-64 bg-accent/10 rounded-full blur-3xl"></div>
+        
+        <div class="relative max-w-4xl mx-auto px-4 text-center animate-fade-up">
+            <!-- 装饰分隔 -->
+            <div class="flex items-center justify-center gap-3 mb-6">
+                <span class="deco-line"></span>
+                <span class="text-accent text-sm tracking-[0.3em] font-medium">RESEARCH REPORT</span>
+                <span class="deco-line"></span>
+            </div>
+            
+            <h2 class="text-3xl md:text-5xl font-bold mb-6 text-primary text-balance leading-tight">
+                传统武术内容小红书年轻用户<br>传播效果分析报告
+            </h2>
+            
+            <p class="text-base md:text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto text-balance">
+                本项目通过数据采集方式，收集258份有效样本，
+                运用Excel与AI大模型完成数据清洗与统计分析，并借助FineBI搭建交互式可视化仪表板。
+                报告聚焦传统武术内容在小红书平台的传播效果，围绕年轻用户点赞、收藏、评论等核心互动指标展开，
+                从内容分类、情感倾向、地域分布多维度拆解传播特征，为内容创作与运营提供数据支撑。
+            </p>
+            
+            <!-- 数据概览小标签 -->
+            <div class="flex flex-wrap justify-center gap-3 mt-10">
+                <div class="bg-white/80 backdrop-blur-sm px-5 py-2.5 rounded-full shadow-card border border-white">
+                    <span class="text-primary font-bold text-lg">258</span>
+                    <span class="text-gray-500 text-sm ml-1">份有效样本</span>
+                </div>
+                <div class="bg-white/80 backdrop-blur-sm px-5 py-2.5 rounded-full shadow-card border border-white">
+                    <span class="text-primary font-bold text-lg">3</span>
+                    <span class="text-gray-500 text-sm ml-1">大核心分析维度</span>
+                </div>
+                <div class="bg-white/80 backdrop-blur-sm px-5 py-2.5 rounded-full shadow-card border border-white">
+                    <span class="text-primary font-bold text-lg">FineBI</span>
+                    <span class="text-gray-500 text-sm ml-1">交互式可视化</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 可视化展示区 -->
+    <section id="dashboard" class="py-14 md:py-20">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-10">
+                <h3 class="text-2xl md:text-3xl font-bold text-primary mb-3">📊 数据可视化仪表板</h3>
+                <div class="flex items-center justify-center gap-3">
+                    <span class="deco-line"></span>
+                    <span class="text-gray-400 text-sm">Interactive Dashboard</span>
+                    <span class="deco-line"></span>
+                </div>
+            </div>
+            
+            <!-- 仪表板预览卡片 -->
+            <div class="bg-white rounded-2xl shadow-card p-5 md:p-7 border border-gray-100 hover:shadow-card-hover transition-all duration-500 hover:-translate-y-1 mb-8">
+                <img 
+                    src="dashboard.png" 
+                    alt="FineBI数据仪表板" 
+                    class="w-full h-auto rounded-xl border border-gray-100 mx-auto"
+                >
+                <p class="text-center text-gray-500 text-sm mt-5">图：FineBI交互式数据仪表板预览</p>
+            </div>
+            
+            <!-- 跳转按钮 -->
+            <div class="text-center">
+                <a 
+                    href="https://pcdemo.finebi.com/webroot/decision/link/uKek" 
+                    target="_blank" 
+                    class="inline-flex items-center gap-2 bg-gradient-to-r from-primary to-primary/90 text-white px-10 py-4 rounded-xl text-base font-medium hover:shadow-xl hover:brightness-105 transition-all duration-300 shadow-lg"
+                >
+                    <span>🔍</span>
+                    <span>点击查看完整交互式仪表板</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 资料下载区 -->
+    <section id="files" class="py-14 md:py-20 bg-white/50">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-10">
+                <h3 class="text-2xl md:text-3xl font-bold text-primary mb-3">📁 项目资料下载</h3>
+                <div class="flex items-center justify-center gap-3">
+                    <span class="deco-line"></span>
+                    <span class="text-gray-400 text-sm">Project Materials</span>
+                    <span class="deco-line"></span>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Excel数据下载 -->
+                <a 
+                    href="数据统计.xlsx" 
+                    download
+                    class="group bg-white rounded-2xl shadow-card p-6 border border-gray-100 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1 flex items-center gap-5 border-l-4 border-l-emerald-500"
+                >
+                    <div class="text-4xl bg-emerald-50 w-16 h-16 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                        📊
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary transition-colors">完整Excel数据表</h4>
+                        <p class="text-gray-500 text-sm mt-1">包含原始数据、清洗后数据和统计结果</p>
+                    </div>
+                </a>
+                
+                <!-- 分析报告下载 -->
+                <a 
+                    href="分析报告.pdf" 
+                    download
+                    class="group bg-white rounded-2xl shadow-card p-6 border border-gray-100 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1 flex items-center gap-5 border-l-4 border-l-highlight"
+                >
+                    <div class="text-4xl bg-red-50 w-16 h-16 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                        📄
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-gray-800 group-hover:text-primary transition-colors">完整分析报告</h4>
+                        <p class="text-gray-500 text-sm mt-1">包含研究背景、方法、结果和结论</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 小组信息区 -->
+    <section id="team" class="py-14 md:py-20">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-10">
+                <h3 class="text-2xl md:text-3xl font-bold text-primary mb-3">👥 小组信息</h3>
+                <div class="flex items-center justify-center gap-3">
+                    <span class="deco-line"></span>
+                    <span class="text-gray-400 text-sm">Team Information</span>
+                    <span class="deco-line"></span>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-2xl shadow-card p-8 md:p-10 border border-gray-100 max-w-2xl mx-auto">
+                <div class="space-y-5">
+                    <div class="flex items-baseline border-b border-gray-100 pb-4">
+                        <span class="text-primary font-semibold w-20 shrink-0">班级</span>
+                        <span class="text-gray-700">民传5班</span>
+                    </div>
+                    <div class="flex items-baseline border-b border-gray-100 pb-4">
+                        <span class="text-primary font-semibold w-20 shrink-0">小组</span>
+                        <span class="text-gray-700">丁霜霜组</span>
+                    </div>
+                    <div class="flex items-baseline border-b border-gray-100 pb-4">
+                        <span class="text-primary font-semibold w-20 shrink-0">组长</span>
+                        <span class="text-gray-700">丁霜霜</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-primary text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <div class="flex items-center justify-center gap-3 mb-4">
+                <span class="h-px w-12 bg-white/20"></span>
+                <span class="text-accent text-xs tracking-[0.25em]">TRADITIONAL MARTIAL ARTS</span>
+                <span class="h-px w-12 bg-white/20"></span>
+            </div>
+            <p class="text-gray-300 text-sm">© 2026 民传5班 丁霜霜组 版权所有</p>
+        </div>
+    </footer>
+</body>
+</html>
